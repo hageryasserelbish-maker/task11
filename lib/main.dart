@@ -1,15 +1,21 @@
 import 'package:flutter/material.dart';
-import 'package:task11/screans/login.dart';
+import 'package:task11/screans/buttom_navbar.dart';
 
 void main() {
-  runApp(GroceryApp());
+  runApp(MyApp());
 }
 
-class GroceryApp extends StatelessWidget {
-  const GroceryApp({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: LoginScreen());
+    return MaterialApp(
+      theme: ThemeData(
+        scaffoldBackgroundColor: Colors.white,
+        fontFamily: 'Arial',
+      ),
+      home: ButtomNavbar(),
+    );
   }
 }
